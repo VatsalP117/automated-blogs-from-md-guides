@@ -7,6 +7,8 @@ export default defineConfig({
 	output: 'static',
 	site: process.env.SITE_URL ?? 'https://example.com',
 	base: process.env.BASE_PATH ?? '/',
+	// Keep spaces between inline elements. Astro 7 removes them by default.
+	compressHTML: true,
 	vite: {
 		resolve: {
 			alias: {
